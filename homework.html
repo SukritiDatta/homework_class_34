@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-do list</title>
+    <style>
+        body {
+            font-family: Arial;
+            background-color: rgb(97, 191, 214);
+            text-align: center;
+        }
+
+        .box {
+            background-color: rgb(202, 255, 149);
+            width: 260px;
+            margin: 50px auto;
+            padding: 15px;
+        }
+
+        button {
+            background: rgb(165, 62, 235);
+            color: rgb(255, 157, 230);
+            border: none;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="box">
+        <h3>📋To-Do List</h3>
+        <form id="myForm">
+            <input id="myInput" type="text" placeholder="Enter text">
+            <button>Add</button>
+        </form>
+        <ul id="myItem"></ul>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
